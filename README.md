@@ -83,6 +83,7 @@ For my DSA Preparation
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/swap1930/LeetCode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/swap1930/LeetCode/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/swap1930/LeetCode/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/swap1930/LeetCode/tree/master/0832-flipping-an-image) |
@@ -137,6 +138,7 @@ For my DSA Preparation
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/swap1930/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/swap1930/LeetCode/tree/master/0171-excel-sheet-column-number) |
+| [0258-add-digits](https://github.com/swap1930/LeetCode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/swap1930/LeetCode/tree/master/0415-add-strings) |
 | [0728-self-dividing-numbers](https://github.com/swap1930/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/swap1930/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -185,4 +187,8 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/swap1930/LeetCode/tree/master/0506-relative-ranks) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/swap1930/LeetCode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
