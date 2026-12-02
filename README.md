@@ -83,6 +83,7 @@ For my DSA Preparation
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/swap1930/LeetCode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/swap1930/LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/swap1930/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/swap1930/LeetCode/tree/master/0415-add-strings) |
@@ -100,6 +101,7 @@ For my DSA Preparation
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/swap1930/LeetCode/tree/master/0067-add-binary) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/swap1930/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/swap1930/LeetCode/tree/master/0832-flipping-an-image) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/swap1930/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -111,6 +113,7 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/swap1930/LeetCode/tree/master/0020-valid-parentheses) |
+| [0067-add-binary](https://github.com/swap1930/LeetCode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/swap1930/LeetCode/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/swap1930/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/swap1930/LeetCode/tree/master/0171-excel-sheet-column-number) |
@@ -138,6 +141,7 @@ For my DSA Preparation
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/swap1930/LeetCode/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/swap1930/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/swap1930/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0258-add-digits](https://github.com/swap1930/LeetCode/tree/master/0258-add-digits) |
