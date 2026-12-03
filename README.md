@@ -149,6 +149,7 @@ For my DSA Preparation
 | [0258-add-digits](https://github.com/swap1930/LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/swap1930/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/swap1930/LeetCode/tree/master/0415-add-strings) |
+| [0509-fibonacci-number](https://github.com/swap1930/LeetCode/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/swap1930/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/swap1930/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/swap1930/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -204,4 +205,13 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/swap1930/LeetCode/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/swap1930/LeetCode/tree/master/0509-fibonacci-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/swap1930/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/swap1930/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
