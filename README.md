@@ -153,6 +153,7 @@ For my DSA Preparation
 | [0728-self-dividing-numbers](https://github.com/swap1930/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/swap1930/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/swap1930/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
+| [2427-number-of-common-factors](https://github.com/swap1930/LeetCode/tree/master/2427-number-of-common-factors) |
 ## Database
 |  |
 | ------- |
@@ -201,6 +202,7 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/swap1930/LeetCode/tree/master/0258-add-digits) |
+| [2427-number-of-common-factors](https://github.com/swap1930/LeetCode/tree/master/2427-number-of-common-factors) |
 ## Recursion
 |  |
 | ------- |
@@ -214,4 +216,16 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/swap1930/LeetCode/tree/master/0509-fibonacci-number) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/swap1930/LeetCode/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/swap1930/LeetCode/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/swap1930/LeetCode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
