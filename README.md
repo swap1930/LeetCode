@@ -30,6 +30,7 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/swap1930/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/swap1930/LeetCode/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swap1930/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/swap1930/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/swap1930/LeetCode/tree/master/0500-keyboard-row) |
@@ -62,6 +63,7 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/swap1930/LeetCode/tree/master/0047-permutations-ii) |
+| [0389-find-the-difference](https://github.com/swap1930/LeetCode/tree/master/0389-find-the-difference) |
 | [0506-relative-ranks](https://github.com/swap1930/LeetCode/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/swap1930/LeetCode/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/swap1930/LeetCode/tree/master/1051-height-checker) |
@@ -106,6 +108,7 @@ For my DSA Preparation
 | ------- |
 | [0067-add-binary](https://github.com/swap1930/LeetCode/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/swap1930/LeetCode/tree/master/0231-power-of-two) |
+| [0389-find-the-difference](https://github.com/swap1930/LeetCode/tree/master/0389-find-the-difference) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/swap1930/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0832-flipping-an-image](https://github.com/swap1930/LeetCode/tree/master/0832-flipping-an-image) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/swap1930/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -123,6 +126,7 @@ For my DSA Preparation
 | [0171-excel-sheet-column-number](https://github.com/swap1930/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/swap1930/LeetCode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/swap1930/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/swap1930/LeetCode/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/swap1930/LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/swap1930/LeetCode/tree/master/0415-add-strings) |
 | [0500-keyboard-row](https://github.com/swap1930/LeetCode/tree/master/0500-keyboard-row) |
