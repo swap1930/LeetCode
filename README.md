@@ -25,6 +25,7 @@ For my DSA Preparation
 | [1207-unique-number-of-occurrences](https://github.com/swap1930/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/swap1930/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/swap1930/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/swap1930/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1773-count-items-matching-a-rule](https://github.com/swap1930/LeetCode/tree/master/1773-count-items-matching-a-rule) |
 ## Hash Table
 |  |
@@ -40,6 +41,7 @@ For my DSA Preparation
 | [0884-uncommon-words-from-two-sentences](https://github.com/swap1930/LeetCode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/swap1930/LeetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1207-unique-number-of-occurrences](https://github.com/swap1930/LeetCode/tree/master/1207-unique-number-of-occurrences) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/swap1930/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -76,6 +78,7 @@ For my DSA Preparation
 | [0884-uncommon-words-from-two-sentences](https://github.com/swap1930/LeetCode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1051-height-checker](https://github.com/swap1930/LeetCode/tree/master/1051-height-checker) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/swap1930/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/swap1930/LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 ## Design
 |  |
 | ------- |
