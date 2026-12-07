@@ -166,6 +166,7 @@ For my DSA Preparation
 | [0509-fibonacci-number](https://github.com/swap1930/LeetCode/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/swap1930/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/swap1930/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [1025-divisor-game](https://github.com/swap1930/LeetCode/tree/master/1025-divisor-game) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/swap1930/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [2427-number-of-common-factors](https://github.com/swap1930/LeetCode/tree/master/2427-number-of-common-factors) |
 ## Database
@@ -229,6 +230,7 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/swap1930/LeetCode/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/swap1930/LeetCode/tree/master/1025-divisor-game) |
 ## Memoization
 |  |
 | ------- |
@@ -245,4 +247,16 @@ For my DSA Preparation
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/swap1930/LeetCode/tree/master/2427-number-of-common-factors) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/swap1930/LeetCode/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/swap1930/LeetCode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/swap1930/LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
