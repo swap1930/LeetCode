@@ -56,6 +56,7 @@ For my DSA Preparation
 | [1021-remove-outermost-parentheses](https://github.com/swap1930/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/swap1930/LeetCode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2000-reverse-prefix-of-word](https://github.com/swap1930/LeetCode/tree/master/2000-reverse-prefix-of-word) |
+| [3174-clear-digits](https://github.com/swap1930/LeetCode/tree/master/3174-clear-digits) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -102,6 +103,7 @@ For my DSA Preparation
 | [0682-baseball-game](https://github.com/swap1930/LeetCode/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/swap1930/LeetCode/tree/master/0832-flipping-an-image) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/swap1930/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
+| [3174-clear-digits](https://github.com/swap1930/LeetCode/tree/master/3174-clear-digits) |
 ## Two Pointers
 |  |
 | ------- |
@@ -148,6 +150,7 @@ For my DSA Preparation
 | [1021-remove-outermost-parentheses](https://github.com/swap1930/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1773-count-items-matching-a-rule](https://github.com/swap1930/LeetCode/tree/master/1773-count-items-matching-a-rule) |
 | [2000-reverse-prefix-of-word](https://github.com/swap1930/LeetCode/tree/master/2000-reverse-prefix-of-word) |
+| [3174-clear-digits](https://github.com/swap1930/LeetCode/tree/master/3174-clear-digits) |
 ## Pigeonhole Principle
 |  |
 | ------- |
