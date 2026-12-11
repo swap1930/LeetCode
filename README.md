@@ -19,6 +19,7 @@ For my DSA Preparation
 | [0682-baseball-game](https://github.com/swap1930/LeetCode/tree/master/0682-baseball-game) |
 | [0804-unique-morse-code-words](https://github.com/swap1930/LeetCode/tree/master/0804-unique-morse-code-words) |
 | [0832-flipping-an-image](https://github.com/swap1930/LeetCode/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/swap1930/LeetCode/tree/master/0867-transpose-matrix) |
 | [0942-di-string-match](https://github.com/swap1930/LeetCode/tree/master/0942-di-string-match) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/swap1930/LeetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1002-find-common-characters](https://github.com/swap1930/LeetCode/tree/master/1002-find-common-characters) |
@@ -102,6 +103,7 @@ For my DSA Preparation
 | [0415-add-strings](https://github.com/swap1930/LeetCode/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/swap1930/LeetCode/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/swap1930/LeetCode/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/swap1930/LeetCode/tree/master/0867-transpose-matrix) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/swap1930/LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [3174-clear-digits](https://github.com/swap1930/LeetCode/tree/master/3174-clear-digits) |
 ## Two Pointers
@@ -126,6 +128,7 @@ For my DSA Preparation
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/swap1930/LeetCode/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/swap1930/LeetCode/tree/master/0867-transpose-matrix) |
 ## String
 |  |
 | ------- |
